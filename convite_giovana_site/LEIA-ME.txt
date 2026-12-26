@@ -1,0 +1,21 @@
+CONVITE GIOVANA LUIZA — PUBLICAÇÃO NO GITHUB PAGES
+
+1. Acesse https://github.com e entre na sua conta.
+2. Clique em New para criar um repositório.
+3. Nome sugerido: convite-giovana
+4. Marque Public e clique em Create repository.
+5. Na página do repositório, clique em Add file > Upload files.
+6. Envie o arquivo index.html deste pacote e clique em Commit changes.
+7. Abra Settings > Pages.
+8. Em Build and deployment, escolha Deploy from a branch.
+9. Selecione branch main e pasta /(root), depois clique Save.
+10. Aguarde a publicação. O GitHub mostrará o endereço do site na seção Pages.
+11. Abra o endereço no celular para testar e compartilhe pelo WhatsApp.
+
+OBSERVAÇÕES
+- O convite está em um único arquivo HTML.
+- Foi preparado para navegadores atuais de Android e iPhone.
+- A data está configurada para 13/02/2027.
+- A confirmação pelo WhatsApp precisa do número de destino preenchido em WHATSAPP_NUMBER no código.
+- O mapa procura “Chácara Florescer”; para localização exata, substitua pelo endereço completo.
+- Você precisa fazer login e publicar pela sua conta; não tenho autorização para acessar sua conta GitHub.
